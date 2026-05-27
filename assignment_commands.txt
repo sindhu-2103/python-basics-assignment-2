@@ -1,0 +1,6 @@
+﻿# Python Assignment 2 Commands
+
+python grade_checker.py
+python student_grades.py
+python write_to_file.py
+python read_from_file.py
